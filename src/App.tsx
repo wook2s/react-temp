@@ -1,0 +1,15 @@
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import GlobalSpinner from "./components/GlobalSpinner";
+import AppRouter from "./router";
+
+
+const queryClient = new QueryClient();
+
+export default function App() {
+  return (
+    <QueryClientProvider client={queryClient}>
+      <GlobalSpinner />
+      <AppRouter />
+    </QueryClientProvider>
+  );
+}
