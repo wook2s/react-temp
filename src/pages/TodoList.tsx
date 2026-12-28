@@ -5,7 +5,7 @@ import type { Todo } from "../types/todo";
 export default function TodoList() {
 
     const { data = [], isError } = useQuery<Todo[]>({
-        queryFn: getTodos,
+        queryFn: () => getTodos(10),
         queryKey: ['todos'] // 캐싱
     });
 
