@@ -4,6 +4,7 @@ import TodoList from "../pages/TodoList";
 import TodoDetail from "../pages/TodoDetail";
 import MainLayout from "../layouts/MainLayout";
 import ProtectedRoute from "./ProtectedRoute";
+import TodoCreate from "../pages/TodoCreate";
 
 export default function AppRouter() {
     return (
@@ -17,6 +18,7 @@ export default function AppRouter() {
                     <Route element={<MainLayout />}>
                         <Route path="/todos" element={<TodoList />} />
                         <Route path="/todos/:id" element={<TodoDetail />} />
+                        <Route path="/todos/create" element={<TodoCreate />} />
                     </Route>
                 </Route>
             </Routes>

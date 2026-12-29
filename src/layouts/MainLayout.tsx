@@ -7,10 +7,11 @@ export default function MainLayout() {
                 <h2>TodoApp Header</h2>
                 <nav>
                     <Link to="/todos">Todo List</Link><br/>
+                    <Link to="/todos/create">Make todo</Link><br/>
                     <Link to="/login">Login</Link>
                 </nav>
             </header>
-            <main>
+            <main style={{marginTop : '20px'}}>
                 <Outlet/>
             </main>
         </div>
